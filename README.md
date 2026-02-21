@@ -1,6 +1,6 @@
 # 🎨 XDesign Assets - AI Mobile Design Agent Assets
 
-> ### Complete Source code + Envs
+> ### Complete Source code + Envs (31% OFF)
 > 👉 **[Get Full XDesign Mobile Agent Repository](https://techwithemma.gumroad.com/l/htnac)**
 
 > ### Commercial License
